@@ -17,6 +17,7 @@ $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <?php foreach ($users as $user): ?>
             <li><?php echo htmlspecialchars($user['name']); ?></li>
         <?php endforeach; ?>
+        
     </ul>
 </body>
 </html>
